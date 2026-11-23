@@ -9,7 +9,8 @@
     "trigger:tencent": "node cli.js --type tencent",
     "trigger:bytedance": "node cli.js --type bytedance",
     "init-cache": "node cli.js --init-cache",
-    "test:regions": "node test/tencent-region-anchor.test.js && node test/bytedance-region-anchor.test.js"
+    "test:regions": "node test/tencent-region-anchor.test.js && node test/bytedance-region-anchor.test.js",
+    "test:history": "node test/weekly-history-dedup.test.js"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.89.0",

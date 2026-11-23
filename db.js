@@ -278,11 +278,17 @@ async function getLastSuccessRecord(reportType, excludeDateRange) {
   );
 }
 
+// 最近 limit 个周期，每个 date_range 只取最后一行。同一份周报发给几个对象就有几行
+// 相同的 input_json，重跑还会再写一遍，按行取会让"最近 N 周"实际不到 N 周。
 async function getRecentRecords(reportType, limit = 4) {
   await getDb();
   return queryAll(
     `SELECT input_json, date_range FROM send_records
-     WHERE report_type = ? AND status = 'success' AND input_json IS NOT NULL
+     WHERE id IN (
+       SELECT MAX(id) FROM send_records
+       WHERE report_type = ? AND status = 'success' AND input_json IS NOT NULL
+       GROUP BY date_range
+     )
      ORDER BY id DESC LIMIT ?`,
     [reportType, limit]
   );
@@ -298,11 +304,16 @@ async function insertInsight({ date_range, report_type, insight_type, content, d
   saveDb();
 }
 
+// 最近 limit 个周期，每个 date_range 只取最后生成的一条（同一周重跑会重复写入）。
 async function getInsights(reportType, insightType, limit = 5) {
   await getDb();
   return queryAll(
     `SELECT * FROM analysis_insights
-     WHERE report_type = ? AND insight_type = ?
+     WHERE id IN (
+       SELECT MAX(id) FROM analysis_insights
+       WHERE report_type = ? AND insight_type = ?
+       GROUP BY date_range
+     )
      ORDER BY id DESC LIMIT ?`,
     [reportType, insightType, limit]
   );
