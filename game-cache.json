@@ -651,7 +651,7 @@
     "link": "https://www.taptap.cn/app/799056",
     "type": "动作冒险、塔防",
     "category": "app",
-    "raw_type": "割草、轻度Roguelike、塔防、废土、末日、社交、角色扮演",
+    "raw_type": "Roguelike、割草、轻度Roguelike、塔防、废土、末日、社交、角色扮演",
     "officialName": "一路狂飙"
   },
   "三国：天下归心_app": {
@@ -665,21 +665,21 @@
     "link": "https://www.taptap.cn/app/330259",
     "type": "射击、动作冒险",
     "category": "app",
-    "raw_type": "搜打撤、生存、射击、动作",
+    "raw_type": "FPS、搜打撤、生存、射击、动作",
     "officialName": "三角洲行动"
   },
   "大话西游：归来_app": {
     "link": "https://www.taptap.cn/app/316990",
-    "type": "角色扮演、养成",
+    "type": "MMORPG、角色扮演",
     "category": "app",
-    "raw_type": "养成、Q版、西游、角色扮演、MMORPG、仙侠、放置、回合制、卡牌",
+    "raw_type": "神话、养成、Q版、西游、角色扮演、MMORPG、仙侠、放置、回合制、卡牌",
     "officialName": "大话西游：归来"
   },
   "奔奔王国_app": {
     "link": "https://www.taptap.cn/app/759692",
-    "type": "策略",
+    "type": "SLG、塔防",
     "category": "app",
-    "raw_type": "策略",
+    "raw_type": "策略、SLG、塔防、中世纪、模拟经营",
     "officialName": "奔奔王国"
   },
   "异环_app": {
@@ -693,7 +693,7 @@
     "link": "https://www.taptap.cn/app/739104",
     "type": "模拟经营、休闲",
     "category": "app",
-    "raw_type": "模拟经营、国风、种田、休闲",
+    "raw_type": "模拟、女性向、模拟经营、国风、种田",
     "officialName": "我的花园世界"
   },
   "捕鱼大作战_app": {
@@ -719,37 +719,37 @@
   },
   "无尽冬日_app": {
     "link": "https://www.taptap.cn/app/521534",
-    "type": "模拟经营、SLG",
+    "type": "SLG、策略",
     "category": "app",
-    "raw_type": "模拟经营、SLG、末日、策略",
+    "raw_type": "放置、模拟经营、SLG、末日、策略",
     "officialName": "无尽冬日"
   },
   "时尚百货城_app": {
     "link": "https://www.taptap.cn/app/783475",
     "type": "模拟经营、养成",
     "category": "app",
-    "raw_type": "模拟经营、养成、换装、女性向、模拟",
+    "raw_type": "模拟经营、养成、换装、放置、经营、女性向、模拟",
     "officialName": "时尚百货城"
   },
   "梦幻消除战_app": {
     "link": "https://www.taptap.cn/app/747820",
-    "type": "休闲、养成",
+    "type": "模拟经营、养成",
     "category": "app",
-    "raw_type": "模拟经营、合成、女性向、养成、剧情、解谜、悬疑",
+    "raw_type": "单机、模拟经营、合成、女性向、养成、剧情、解谜、悬疑",
     "officialName": "梦幻消除战"
   },
   "梦幻西游_app": {
     "link": "https://www.taptap.cn/app/2315",
     "type": "角色扮演、MMORPG",
     "category": "app",
-    "raw_type": "回合制、MMORPG、角色扮演、仙侠、放置、自由交易、Q版、西游",
+    "raw_type": "回合制、角色扮演、仙侠、放置、Q版、神话、国风、自由交易、西游",
     "officialName": "梦幻西游"
   },
   "永恒大陆_app": {
-    "link": "https://apps.apple.com/cn/app/%E6%B0%B8%E6%81%92%E5%A4%A7%E9%99%86-%E5%8E%9F%E6%B1%81%E5%8E%9F%E5%91%B3%E6%9C%88%E5%8D%A1%E7%89%88%E5%A5%87%E8%BF%B9/id6756638855",
-    "type": "角色扮演、MMORPG",
+    "link": "https://www.taptap.cn/app/944706",
+    "type": "角色扮演、养成",
     "category": "app",
-    "raw_type": "MMORPG、奇迹、复刻经典、养老服",
+    "raw_type": "放置、角色扮演、文字、刷宝、休闲、奇幻",
     "officialName": "永恒大陆"
   },
   "永远的蔚蓝星球_app": {
@@ -763,42 +763,42 @@
     "link": "https://www.taptap.cn/app/188212",
     "type": "角色扮演、养成",
     "category": "app",
-    "raw_type": "抓宠、回合制、养成、童年、宠物、角色扮演",
+    "raw_type": "开放世界、抓宠、回合制、养成、童年、宠物、角色扮演",
     "officialName": "洛克王国：世界"
   },
   "烈焰觉醒_app": {
     "link": "https://www.taptap.cn/app/764540",
-    "type": "角色扮演、MMORPG",
+    "type": "MMORPG、角色扮演",
     "category": "app",
-    "raw_type": "角色扮演、MMORPG",
+    "raw_type": "MMORPG、角色扮演",
     "officialName": "烈焰觉醒"
   },
   "燕云十六声_app": {
     "link": "https://www.taptap.cn/app/239372",
-    "type": "角色扮演、动作冒险",
+    "type": "动作冒险、角色扮演",
     "category": "app",
-    "raw_type": "开放世界、动作、武侠、高画质、多人联机、角色扮演",
+    "raw_type": "开放世界、动作、武侠、高画质、写实、多人联机、角色扮演",
     "officialName": "燕云十六声"
   },
   "率土之滨_app": {
     "link": "https://www.taptap.cn/app/4682",
     "type": "SLG、策略",
     "category": "app",
-    "raw_type": "策略、SLG、三国、3D、UP主推荐",
+    "raw_type": "策略、三国、UP主推荐、SLG、3D、多人联机",
     "officialName": "率土之滨"
   },
   "神泣：纷争_app": {
     "link": "https://www.taptap.cn/app/839042",
-    "type": "角色扮演、MMORPG",
+    "type": "MMORPG、角色扮演",
     "category": "app",
     "raw_type": "魔幻、多人联机、MMORPG、角色扮演",
     "officialName": "神泣：纷争"
   },
   "超自然行动组_app": {
     "link": "https://www.taptap.cn/app/714123",
-    "type": "动作冒险、策略",
+    "type": "动作冒险、射击",
     "category": "app",
-    "raw_type": "合作、密室、盗墓、冒险、新怪谈、恐怖、策略、动作、多人联机、生存",
+    "raw_type": "搜打撤、盗墓、恐怖、多人联机、合作、生存、密室、冒险、动作、策略",
     "officialName": "超自然行动组"
   },
   "逆战：未来_app": {
@@ -826,7 +826,7 @@
     "link": "https://www.taptap.cn/app/5797",
     "type": "角色扮演、策略",
     "category": "app",
-    "raw_type": "回合制、角色扮演、策略、放置、国风",
+    "raw_type": "回合制、角色扮演、策略、放置、多人联机、国风、修仙",
     "officialName": "问道"
   },
   "三国大冒险_app": {
@@ -845,37 +845,37 @@
   },
   "向僵尸开炮_app": {
     "link": "https://www.taptap.cn/app/583688",
-    "type": "塔防、策略",
+    "type": "塔防、射击",
     "category": "app",
-    "raw_type": "塔防、割草、策略、多人联机、弹幕射击、轻度Roguelike、养成、竞技、末日、解压",
+    "raw_type": "塔防、割草、策略、多人联机、丧尸、弹幕射击、轻度Roguelike、养成、竞技、末日、射击、解压",
     "officialName": "向僵尸开炮"
   },
   "乱涂彩世界_app": {
     "link": "https://www.taptap.cn/app/748842",
-    "type": "休闲、二次元",
+    "type": "射击、二次元",
     "category": "app",
-    "raw_type": "解压、涂色、二次元、弹幕射击、卡牌",
+    "raw_type": "多人联机、动作、解压、涂色、二次元、弹幕射击、卡牌",
     "officialName": "乱涂彩世界"
   },
   "斗破苍穹_app": {
     "link": "https://www.taptap.cn/app/804843",
     "type": "卡牌、角色扮演",
     "category": "app",
-    "raw_type": "卡牌、角色扮演、养成、策略、回合制",
+    "raw_type": "卡牌、角色扮演、养成、策略、放置、回合制",
     "officialName": "斗破苍穹"
   },
   "仙遇_app": {
     "link": "https://www.taptap.cn/app/384832",
-    "type": "角色扮演、MMORPG",
+    "type": "MMORPG、角色扮演",
     "category": "app",
-    "raw_type": "MMORPG、3D、国风、多人联机、修仙、角色扮演",
+    "raw_type": "ARPG、MMORPG、3D、国风、多人联机、修仙、角色扮演",
     "officialName": "仙遇"
   },
   "三角洲_app": {
     "link": "https://www.taptap.cn/app/330259",
     "type": "射击、动作冒险",
     "category": "app",
-    "raw_type": "搜打撤、生存、射击、动作",
+    "raw_type": "FPS、搜打撤、生存、射击、动作",
     "officialName": "三角洲行动"
   },
   "龙腾天下_app": {
@@ -903,7 +903,7 @@
     "link": "https://www.taptap.cn/app/717836",
     "type": "角色扮演、养成",
     "category": "app",
-    "raw_type": "放置、角色扮演、冒险、竖屏、二次元、养成、可爱、策略",
+    "raw_type": "放置、角色扮演、冒险、竖屏、奇幻、二次元、养成、可爱、策略",
     "officialName": "杖剑传说"
   },
   "西游降妖记_minigame": {
@@ -939,7 +939,7 @@
   "无畏契约_app": {
     "link": "https://www.taptap.cn/app/722210",
     "type": "射击、竞技",
-    "raw_type": "多人联机、FPS、竞技",
+    "raw_type": "多人联机、FPS、竞技、射击、动作",
     "category": "app",
     "officialName": "无畏契约：源能行动"
   },
@@ -972,7 +972,7 @@
     "link": "https://www.taptap.cn/app/151294",
     "type": "动作冒险、角色扮演",
     "category": "app",
-    "raw_type": "2D、横版、角色扮演、格斗、动作、冒险、热血、多人联机",
+    "raw_type": "横版、角色扮演、格斗、动作、冒险、热血、2D、ARPG、多人联机",
     "officialName": "地下城与勇士：起源"
   },
   "微乐江苏麻将_minigame": {
@@ -1063,7 +1063,7 @@
     "link": "https://www.taptap.cn/app/231537",
     "type": "SLG、策略",
     "category": "app",
-    "raw_type": "SLG、策略、战争、三国",
+    "raw_type": "策略、SLG、战争、三国",
     "officialName": "三国：谋定天下"
   },
   "车道管理_minigame": {
@@ -1119,7 +1119,7 @@
     "link": "https://www.taptap.cn/app/788702",
     "type": "MMORPG、角色扮演",
     "category": "app",
-    "raw_type": "仙侠、MMORPG、养成、角色扮演",
+    "raw_type": "国风、仙侠、MMORPG、养成、角色扮演",
     "officialName": "灵妖劫"
   },
   "次神光之觉醒_minigame": {
@@ -1223,21 +1223,21 @@
     "link": "https://www.taptap.cn/app/621548",
     "type": "射击、策略",
     "category": "app",
-    "raw_type": "战舰、射击、战争、策略",
+    "raw_type": "军事、TPS、战舰、射击、战争、策略",
     "officialName": "苍蓝前线"
   },
   "上古王冠_app": {
     "link": "https://www.taptap.cn/app/204923",
-    "type": "卡牌、养成",
+    "type": "卡牌、策略",
     "category": "app",
-    "raw_type": "卡牌、策略、养成、竖屏、国风、放置、回合制、3D、收集",
+    "raw_type": "卡牌、策略、养成、竖屏、国风、放置、3D、奇幻、回合制、收集",
     "officialName": "上古王冠"
   },
   "梦幻西游互通版_app": {
     "link": "https://www.taptap.cn/app/17935",
     "type": "角色扮演、MMORPG",
     "category": "app",
-    "raw_type": "回合制、MMORPG、角色扮演、仙侠、放置、自由交易、多人联机、Q版、西游",
+    "raw_type": "回合制、角色扮演、仙侠、放置、自由交易、多人联机、Q版、西游",
     "officialName": "梦幻西游互通版"
   },
   "跃动小子_app": {
@@ -1255,9 +1255,9 @@
     "officialName": "斗罗大陆：魂师对决"
   },
   "幻斗英雄_app": {
-    "link": "https://apps.apple.com/cn/app/%E5%B9%BB%E6%96%97%E8%8B%B1%E9%9B%84-%E5%A4%8D%E5%8F%A4%E6%94%BB%E9%80%9F%E4%B8%89%E8%81%8C%E4%B8%9A/id6758758924",
-    "type": "角色扮演、MMORPG",
-    "raw_type": "角色扮演、MMORPG",
+    "link": "https://www.taptap.cn/app/942314",
+    "type": "休闲",
+    "raw_type": "休闲",
     "category": "app",
     "officialName": "幻斗英雄"
   },
@@ -1265,21 +1265,21 @@
     "link": "https://www.taptap.cn/app/827480",
     "type": "角色扮演",
     "category": "app",
-    "raw_type": "角色扮演",
+    "raw_type": "修仙、角色扮演",
     "officialName": "灵画师"
   },
   "盛世天下：女王的游戏_app": {
     "link": "https://www.taptap.cn/app/30089",
-    "type": "养成、其他",
+    "type": "角色扮演",
     "category": "app",
-    "raw_type": "文字",
+    "raw_type": "文字、剧情",
     "officialName": "盛世天下"
   },
   "最佳球会_app": {
     "link": "https://www.taptap.cn/app/225233",
     "type": "模拟经营、竞技",
     "category": "app",
-    "raw_type": "足球、策略、模拟、动作、3D、竞技、体育",
+    "raw_type": "足球、策略、模拟、动作、竞技、体育、多人联机、电子竞技、PVP、支持手柄、3D、单人、经营、合作、自走棋、物理",
     "officialName": "最佳球会"
   },
   "星辰变：归来_app": {
@@ -1325,16 +1325,16 @@
   },
   "封神幻想世界_app": {
     "link": "https://www.taptap.cn/app/582594",
-    "type": "MMORPG、养成",
+    "type": "MMORPG、角色扮演",
     "category": "app",
-    "raw_type": "MMORPG、宠物、社交、封神、神话、多人联机、国风、养成、策略、回合制",
+    "raw_type": "MMORPG、宠物、社交、封神、神话、多人联机、国风、养成、策略、回合制、角色扮演",
     "officialName": "封神幻想世界"
   },
   "大话西游_app": {
     "link": "https://www.taptap.cn/app/2316",
-    "type": "MMORPG、角色扮演",
+    "type": "角色扮演、养成",
     "category": "app",
-    "raw_type": "角色扮演、回合制、仙侠、动作、养成、策略、Q版、西游、MMORPG",
+    "raw_type": "角色扮演、回合制、仙侠、动作、Q版、神话、养成、策略、西游",
     "officialName": "大话西游"
   },
   "烈火封神_app": {
@@ -1422,7 +1422,7 @@
     "link": "https://www.taptap.cn/app/231537",
     "type": "SLG、策略",
     "category": "app",
-    "raw_type": "SLG、策略、战争、三国",
+    "raw_type": "策略、SLG、战争、三国",
     "officialName": "三国：谋定天下"
   },
   "搬砖没我快_minigame": {
@@ -1475,16 +1475,16 @@
   },
   "王者荣耀_app": {
     "link": "https://www.taptap.cn/app/2301",
-    "type": "竞技、策略",
+    "type": "竞技、动作冒险",
     "category": "app",
-    "raw_type": "MOBA、5v5、多人联机、自走棋",
+    "raw_type": "动作、多人联机、自走棋、5V5、MOBA、PVP",
     "officialName": "王者荣耀"
   },
   "逆水寒_app": {
     "link": "https://www.taptap.cn/app/191385",
-    "type": "MMORPG、角色扮演",
+    "type": "角色扮演、MMORPG",
     "category": "app",
-    "raw_type": "开放世界、武侠、高画质、养成、多人联机、MMORPG、捏脸、3D、角色扮演",
+    "raw_type": "开放世界、武侠、高画质、养成、3D、多人联机、捏脸、角色扮演",
     "officialName": "逆水寒"
   },
   "我要当老祖_minigame": {
@@ -1522,14 +1522,14 @@
     "link": "https://www.taptap.cn/app/739697",
     "type": "动作冒险、角色扮演",
     "category": "app",
-    "raw_type": "横版、角色扮演、格斗、冒险、多人联机、街机、动作",
+    "raw_type": "横版、角色扮演、格斗、冒险、多人联机、ARPG、街机、动作",
     "officialName": "时空猎人·觉醒"
   },
   "忍者必须死_app": {
     "link": "https://www.taptap.cn/app/79068",
     "type": "动作冒险、竞技",
     "category": "app",
-    "raw_type": "动作、跑酷、忍者、横版、火柴人、多人联机、打击感、2D、手速、反应",
+    "raw_type": "动作、跑酷、忍者、横版、火柴人、多人联机、打击感、手速、2D、水墨、反应",
     "officialName": "忍者必须死3"
   },
   "我要当老祖_app": {
@@ -1548,9 +1548,9 @@
   },
   "解忧梦幻岛_app": {
     "link": "https://www.taptap.cn/app/874429",
-    "type": "模拟经营、休闲",
+    "type": "模拟经营、养成",
     "category": "app",
-    "raw_type": "模拟经营、休闲",
+    "raw_type": "模拟经营、种田、经营、模拟、养成",
     "officialName": "解忧梦幻岛"
   },
   "指尖四川麻将_app": {
@@ -1564,7 +1564,7 @@
     "link": "https://www.taptap.cn/app/139546",
     "type": "SLG、策略",
     "category": "app",
-    "raw_type": "SLG、策略、三国、模拟经营、多人联机、战争、经营",
+    "raw_type": "策略、三国、SLG、模拟经营、多人联机、战争、经营",
     "officialName": "三国志·战略版"
   },
   "心跳陷落_app": {
@@ -1576,9 +1576,9 @@
   },
   "龙之谷：启程_app": {
     "link": "https://www.taptap.cn/app/858841",
-    "type": "MMORPG、角色扮演",
+    "type": "MMORPG、动作冒险",
     "category": "app",
-    "raw_type": "MMORPG、多人联机、冒险、角色扮演",
+    "raw_type": "ARPG、动作、MMORPG、多人联机、冒险、角色扮演",
     "officialName": "龙之谷：启程"
   },
   "凡人修仙传：人界篇_app": {
@@ -1610,7 +1610,7 @@
     "link": "https://www.taptap.cn/app/79068",
     "type": "动作冒险、竞技",
     "category": "app",
-    "raw_type": "动作、跑酷、忍者、横版、火柴人、多人联机、打击感、2D、手速、反应",
+    "raw_type": "动作、跑酷、忍者、横版、火柴人、多人联机、打击感、手速、2D、水墨、反应",
     "officialName": "忍者必须死3"
   },
   "思维方阵_minigame": {
@@ -1693,16 +1693,16 @@
   },
   "遗忘之海_app": {
     "link": "https://www.taptap.cn/app/755604",
-    "type": "动作冒险、角色扮演",
+    "type": "角色扮演、策略",
     "category": "app",
-    "raw_type": "角色扮演、开放世界、冒险、剧情、策略、航海",
+    "raw_type": "角色扮演、开放世界、冒险、剧情、策略、航海、回合制、多人联机、探索、支持Steam控制器、支持手柄、奇幻、捏脸、合作",
     "officialName": "遗忘之海"
   },
   "鹅鸭杀_app": {
     "link": "https://www.taptap.cn/app/258720",
-    "type": "竞技、休闲",
+    "type": "休闲、竞技",
     "category": "app",
-    "raw_type": "狼人杀、PVP、休闲、多人联机、策略",
+    "raw_type": "狼人杀、卡通、桌游、PVP、休闲、多人联机、策略",
     "officialName": "鹅鸭杀"
   },
   "解压闯一关_minigame": {
@@ -1719,16 +1719,16 @@
   },
   "斗破苍穹：斗帝之路_app": {
     "link": "https://www.taptap.cn/app/842754",
-    "type": "MMORPG、角色扮演",
+    "type": "角色扮演、养成",
     "category": "app",
-    "raw_type": "MMORPG、养成、角色扮演",
+    "raw_type": "放置、MMORPG、养成、角色扮演",
     "officialName": "斗破苍穹：斗帝之路"
   },
   "热血江湖：觉醒_app": {
     "link": "https://www.taptap.cn/app/771649",
     "type": "角色扮演",
     "category": "app",
-    "raw_type": "角色扮演",
+    "raw_type": "武侠、角色扮演",
     "officialName": "热血江湖：觉醒"
   },
   "向末日开炮_minigame": {
@@ -1837,19 +1837,19 @@
     "link": "https://www.taptap.cn/app/70056",
     "type": "射击、竞技",
     "category": "app",
-    "raw_type": "多人联机、射击、FPS、PVP、竞技、TPS、3D、第三人称视角、团队合作、合作",
+    "raw_type": "吃鸡、多人联机、射击、FPS、竞技、TPS、第三人称视角、团队合作、合作、PVP、3D",
     "officialName": "和平精英"
   },
   "原始征途_app": {
     "link": "https://www.taptap.cn/app/236626",
-    "type": "角色扮演",
+    "type": "MMORPG、角色扮演",
     "category": "app",
-    "raw_type": "角色扮演",
+    "raw_type": "多人联机、MMORPG、角色扮演",
     "officialName": "原始征途"
   },
   "梦幻西游：再续前缘_app": {
     "link": "https://www.taptap.cn/app/902083",
-    "type": "角色扮演、MMORPG",
+    "type": "MMORPG、角色扮演",
     "raw_type": "MMORPG、角色扮演",
     "category": "app",
     "officialName": "梦幻西游：再续前缘"
@@ -1893,14 +1893,14 @@
   },
   "诡秘之主_app": {
     "link": "https://www.taptap.cn/app/281223",
-    "type": "角色扮演、MMORPG",
+    "type": "MMORPG、角色扮演",
     "category": "app",
-    "raw_type": "角色扮演、MMORPG、魔幻、开放世界",
+    "raw_type": "MMORPG、诡秘之主、角色扮演、魔幻、写实、开放世界",
     "officialName": "诡秘之主"
   },
   "梦幻西游再续前缘_app": {
     "link": "https://www.taptap.cn/app/902083",
-    "type": "角色扮演、MMORPG",
+    "type": "MMORPG、角色扮演",
     "raw_type": "MMORPG、角色扮演",
     "category": "app",
     "officialName": "梦幻西游：再续前缘"
@@ -1913,10 +1913,10 @@
     "officialName": "金铲铲之战"
   },
   "向末日开炮_app": {
-    "link": "https://apps.apple.com/cn/app/%E5%90%91%E6%9C%AB%E6%97%A5%E5%BC%80%E7%82%AE/id6748045272",
-    "type": "SLG、塔防",
+    "link": "https://www.taptap.cn/app/917617",
+    "type": "塔防、策略",
     "category": "app",
-    "raw_type": "策略、SLG、末日生存、塔防",
+    "raw_type": "休闲、策略、经营、塔防、丧尸、末日、竖屏",
     "officialName": "向末日开炮"
   },
   "拼成彩虹_minigame": {
@@ -1975,16 +1975,16 @@
     "officialName": "金铲铲之战"
   },
   "开心消消乐_app": {
-    "link": "https://sj.qq.com/appdetail/com.happyelements.AndroidAnimal.qq",
-    "type": "休闲、益智",
+    "link": "https://www.taptap.cn/app/2321",
+    "type": "益智、休闲",
     "category": "app",
-    "raw_type": "休闲益智、消除、萌系、乐元素",
+    "raw_type": "益智、消除、休闲、单机",
     "officialName": "开心消消乐"
   },
   "无畏契约：源能行动_app": {
     "link": "https://www.taptap.cn/app/722210",
     "type": "射击、竞技",
-    "raw_type": "多人联机、FPS、竞技",
+    "raw_type": "多人联机、FPS、竞技、射击、动作",
     "category": "app",
     "officialName": "无畏契约：源能行动"
   },
@@ -2006,7 +2006,7 @@
     "link": "https://www.taptap.cn/app/820664",
     "type": "MMORPG、角色扮演",
     "category": "app",
-    "raw_type": "多人联机、仙侠、MMORPG",
+    "raw_type": "多人联机、仙侠、MMORPG、回合制、角色扮演",
     "officialName": "梦幻新诛仙：轻享"
   },
   "塔塔冒险队_minigame": {
@@ -2041,16 +2041,16 @@
   },
   "王者万象棋_app": {
     "link": "https://www.taptap.cn/app/243110",
-    "type": "竞技、策略",
+    "type": "策略、竞技",
     "category": "app",
-    "raw_type": "竞技、PVP、回合制",
+    "raw_type": "多人联机、竞技、PVP、回合制、王者荣耀、自走棋、策略",
     "officialName": "王者万象棋"
   },
   "弹壳战机！_app": {
     "link": "https://www.taptap.cn/app/918210",
-    "type": "射击、动作冒险",
+    "type": "射击、休闲",
     "category": "app",
-    "raw_type": "射击、弹幕、弹幕射击",
+    "raw_type": "射击、弹幕、弹幕射击、Roguelike、休闲",
     "officialName": "弹壳战机"
   },
   "爆爆英雄_minigame": {
@@ -2090,17 +2090,17 @@
     "officialName": "三界降妖录"
   },
   "闪耀吧！噜咪_app": {
-    "link": "https://apps.apple.com/cn/app/%E9%97%AA%E8%80%80%E5%90%A7-%E5%99%9C%E5%92%AA/id6754912970",
+    "link": "https://www.taptap.cn/app/784122",
     "type": "角色扮演、养成",
     "category": "app",
-    "raw_type": "角色扮演、冒险、策略、养成",
+    "raw_type": "抓宠、卡牌、放置、冒险、角色扮演、养成、模拟经营、休闲",
     "officialName": "闪耀吧！噜咪"
   },
   "伊莫_app": {
     "link": "https://www.taptap.cn/app/748031",
-    "type": "动作冒险、养成",
+    "type": "动作冒险、角色扮演",
     "category": "app",
-    "raw_type": "抓宠、冒险、开放世界",
+    "raw_type": "ARPG、抓宠、冒险、开放世界、高画质、宠物、角色扮演",
     "officialName": "伊莫"
   },
   "上个了车_minigame": {
@@ -2123,9 +2123,9 @@
   },
   "烽火望长安_app": {
     "link": "https://www.taptap.cn/app/716232",
-    "type": "SLG、策略",
+    "type": "卡牌、策略",
     "category": "app",
-    "raw_type": "国风、历史、策略",
+    "raw_type": "国风、历史、策略、卡牌",
     "officialName": "烽火望长安"
   },
   "甄嬛传：归来_minigame": {
@@ -2205,7 +2205,7 @@
     "link": "https://www.taptap.cn/app/593829",
     "type": "角色扮演、二次元",
     "category": "app",
-    "raw_type": "角色扮演、二次元、开放世界",
+    "raw_type": "角色扮演、二次元、开放世界、冒险、动作、养成、收集",
     "officialName": "蓝色星原：旅谣"
   },
   "幻想仙灵_minigame": {
@@ -2265,9 +2265,9 @@
   },
   "地城狩猎_app": {
     "link": "https://www.taptap.cn/app/860527",
-    "type": "动作冒险、角色扮演",
+    "type": "角色扮演、策略",
     "category": "app",
-    "raw_type": "刷宝、Roguelike、地牢",
+    "raw_type": "刷宝、Roguelike、地牢、角色扮演、策略、养成",
     "officialName": "地城狩猎"
   },
   "不停找找找_minigame": {
@@ -2307,24 +2307,24 @@
     "officialName": "冲啊，逗英雄"
   },
   "篮球少女：飞跃巅峰_app": {
-    "link": "https://apps.apple.com/cn/app/%E7%AF%AE%E7%90%83%E5%B0%91%E5%A5%B3-%E9%A3%9E%E8%B7%83%E5%B7%85%E5%B3%B0/id6800167533",
-    "type": "养成、卡牌",
+    "link": "https://www.taptap.cn/app/741112",
+    "type": "卡牌、养成",
     "category": "app",
-    "raw_type": "卡牌、体育、养成、策略",
+    "raw_type": "卡牌、二次元、养成、篮球、模拟、美少女、体育、策略",
     "officialName": "篮球少女：飞跃巅峰"
   },
   "星途天城_app": {
-    "link": "https://apps.apple.com/cn/app/%E6%98%9F%E9%80%94%E5%A4%A9%E5%9F%8E/id6503579813",
-    "type": "卡牌、策略",
+    "link": "https://www.taptap.cn/app/893924",
+    "type": "卡牌、养成",
     "category": "app",
-    "raw_type": "策略、卡牌、回合制、角色扮演",
+    "raw_type": "卡牌、养成、神话、美少女、策略、蒸汽朋克、角色扮演",
     "officialName": "星途天城"
   },
   "拳皇·命运_app": {
     "link": "https://www.taptap.cn/app/868037",
     "type": "动作冒险、竞技",
     "category": "app",
-    "raw_type": "动作、格斗、竞技",
+    "raw_type": "动作、格斗、竞技、PVP、街机",
     "officialName": "拳皇·命运"
   },
   "益智闯一关_minigame": {
@@ -2353,9 +2353,9 @@
   },
   "桃园：将帅录_app": {
     "link": "https://www.taptap.cn/app/942822",
-    "type": "角色扮演",
+    "type": "角色扮演、策略",
     "category": "app",
-    "raw_type": "角色扮演",
+    "raw_type": "三国、角色扮演",
     "officialName": "桃园：将帅录"
   },
   "整理师竞争_minigame": {
@@ -2391,21 +2391,21 @@
   "明日方舟_app": {
     "link": "https://www.taptap.cn/app/70253",
     "type": "塔防、二次元",
-    "raw_type": "塔防、二次元、美少女",
+    "raw_type": "塔防、二次元、养成、美少女、策略、日系、硬核、UP主推荐、收集、废土、拟人",
     "category": "app",
     "officialName": "明日方舟"
   },
   "白银之城_app": {
-    "link": "https://apps.apple.com/cn/app/%E7%99%BD%E9%93%B6%E4%B9%8B%E5%9F%8E/id6758292180",
-    "type": "动作冒险、角色扮演",
+    "link": "https://www.taptap.cn/app/754910",
+    "type": "动作冒险、二次元",
     "category": "app",
-    "raw_type": "角色扮演、开放世界、动作冒险、侦探推理",
+    "raw_type": "二次元、侦探、ARPG、开放世界、动作、角色扮演",
     "officialName": "白银之城"
   },
   "明日方舟：终末地_app": {
     "link": "https://www.taptap.cn/app/232326",
     "type": "二次元、角色扮演",
-    "raw_type": "二次元、角色扮演、模拟经营",
+    "raw_type": "二次元、角色扮演、模拟经营、冒险、科幻",
     "category": "app",
     "officialName": "明日方舟：终末地"
   },
@@ -2477,10 +2477,60 @@
     "officialName": "手机反恐特别行动"
   },
   "新仙魔九界_app": {
-    "link": "https://sj.qq.com/appdetail/com.tencent.tmgp.jjxm",
-    "type": "MMORPG、策略",
+    "link": "https://www.taptap.cn/app/232358",
+    "type": "角色扮演",
     "category": "app",
-    "raw_type": "策略、MMORPG、仙侠、卡通",
+    "raw_type": "角色扮演",
     "officialName": "新仙魔九界"
+  },
+  "我叫MT：崛起_minigame": {
+    "link": "https://sj.qq.com/appdetail/wx96d5cd65b58b13b2",
+    "type": "卡牌、策略",
+    "category": "minigame",
+    "officialName": "我叫MT：崛起"
+  },
+  "我在古代有座城_minigame": {
+    "link": "https://sj.qq.com/appdetail/wxaeb2dc12ad2bc1b0",
+    "type": "模拟经营、策略",
+    "category": "minigame",
+    "officialName": "我在古代有座城"
+  },
+  "星期六魔王_minigame": {
+    "link": "https://sj.qq.com/appdetail/wx848419806876d450",
+    "type": "棋牌、棋类",
+    "category": "minigame",
+    "officialName": "星期六魔王"
+  },
+  "山海有花田_minigame": {
+    "link": "https://sj.qq.com/appdetail/wx4d6c8a52a1723775",
+    "type": "休闲益智、经营",
+    "category": "minigame",
+    "officialName": "山海有花田"
+  },
+  "花花农场_minigame": {
+    "link": "https://sj.qq.com/appdetail/wxa7766a7c2c0ff0d2",
+    "type": "棋牌、棋类",
+    "category": "minigame",
+    "officialName": "花花农场"
+  },
+  "英雄大对决_minigame": {
+    "link": "https://sj.qq.com/appdetail/wx7c75980a7ef417a5",
+    "type": "策略、塔防",
+    "category": "minigame",
+    "officialName": "英雄大对决"
+  },
+  "我在古代有座城_app": {
+    "link": "https://www.taptap.cn/app/1009083",
+    "type": "模拟经营",
+    "category": "app",
+    "raw_type": "古风、经营",
+    "officialName": "我在古代有座城"
+  },
+  "龙约_app": {
+    "link": "https://www.taptap.cn/app/773648",
+    "type": "角色扮演",
+    "category": "app",
+    "raw_type": "奇幻、角色扮演",
+    "officialName": "龙约"
   }
 }
