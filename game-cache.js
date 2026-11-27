@@ -296,6 +296,60 @@ async function closeBrowser() {
   if (browser) await browser.close().catch(() => {});
 }
 
+// Pick the matching app out of the agg-search responses a TapTap search page
+// fires. The page sends several: the early ones are type=mix and, for some
+// games, hold only moment/brand cards (moment.app carries a placeholder title
+// "该游戏已下架", so it is useless for matching). Only the type=app response
+// reliably lists the apps, so its candidates are tried first.
+const groupsOfAgg = r => (Array.isArray(r?.data?.list) ? r.data.list : []);
+const isAppAggResponse = r => groupsOfAgg(r).some(g => g?.type === 'app');
+
+function pickTapTapApp(responses, gameName) {
+  const appsOf = group => {
+    const apps = [];
+    if (group?.app) apps.push(group.app);
+    if (Array.isArray(group?.list)) {
+      for (const item of group.list) if (item?.app) apps.push(item.app);
+    }
+    return apps;
+  };
+  const groups = responses.flatMap(groupsOfAgg);
+  const ordered = [
+    ...groups.filter(g => g?.type === 'app'),
+    ...groups.filter(g => g?.type !== 'app'),
+  ].flatMap(appsOf);
+
+  const nameNorm = stripPunct(gameName);
+  for (const app of ordered) {
+    const titleNorm = stripPunct(app.title || '');
+    if (!titleNorm) continue;
+    if (titleNorm.includes(nameNorm) || nameNorm.includes(titleNorm)) return app;
+  }
+  return null;
+}
+
+// Read the full tag list from a TapTap app detail page. The page renders all
+// tags as /tag/ links (the ones behind 展开 are in the DOM, just collapsed), in
+// the intro chip row and again in the aside overview. Intro chips are preferred;
+// the aside is a fallback. The legacy `taptap://library?tag=` payload pattern is
+// kept for older markup. Result is de-duplicated, in page order.
+function extractTapTapTags(html) {
+  const collect = (re) => {
+    const tags = [];
+    let m;
+    while ((m = re.exec(html)) !== null) {
+      const t = m[1].replace(/<!--[\s\S]*?-->/g, '').replace(/<[^>]+>/g, '').trim();
+      if (t && !tags.includes(t)) tags.push(t);
+    }
+    return tags;
+  };
+  const intro = collect(/<a\b[^>]*class="[^"]*\bapp-intro__tag-item\b[^"]*"[^>]*>([\s\S]*?)<\/a>/g);
+  if (intro.length) return intro;
+  const asideTags = collect(/<a\b[^>]*class="[^"]*\bapp-aside-overview__tag\b[^"]*"[^>]*>([\s\S]*?)<\/a>/g);
+  if (asideTags.length) return asideTags;
+  return collect(/,"([^"]+)","taptap:\/\/taptap\.com\/library\?tag=/g);
+}
+
 async function searchAppFromTapTap(gameName) {
   let page;
   let acquired = false;
@@ -304,42 +358,33 @@ async function searchAppFromTapTap(gameName) {
     acquired = true;
     page = await browser.newPage();
 
-    let apiData = null;
-    const apiPromise = new Promise((resolve) => {
-      page.on('response', async (resp) => {
-        if (apiData) return;
-        const url = resp.url();
-        if (url.includes('webapiv2/search') && url.includes('agg-search') && resp.status() === 200) {
-          try { apiData = await resp.json(); resolve(apiData); } catch {}
-        }
-      });
-      setTimeout(() => resolve(null), 20000);
+    // Collect EVERY agg-search response; resolve early once the type=app one
+    // has arrived (it is the one that lists apps), otherwise on timeout.
+    const responses = [];
+    let gotApp;
+    const appArrived = new Promise((resolve) => { gotApp = resolve; });
+    page.on('response', async (resp) => {
+      const url = resp.url();
+      if (url.includes('webapiv2/search') && url.includes('agg-search') && resp.status() === 200) {
+        try {
+          const json = await resp.json();
+          responses.push(json);
+          if (isAppAggResponse(json)) gotApp();
+        } catch {}
+      }
     });
 
     await page.goto(
       `https://www.taptap.cn/search/${encodeURIComponent(gameName)}?type=app`,
       { waitUntil: 'networkidle0', timeout: 20000 },
     );
-    await apiPromise;
+    // networkidle0 usually means all responses are in; allow a short grace for
+    // the async resp.json() of the type=app response to settle.
+    await Promise.race([appArrived, new Promise(r => setTimeout(r, 3000))]);
     await page.close();
 
-    if (!apiData?.data?.list) return null;
-
-    const nameNorm = stripPunct(gameName);
-    const apps = [];
-    for (const group of apiData.data.list) {
-      if (group.app) apps.push(group.app);
-      if (Array.isArray(group.list)) {
-        for (const item of group.list) {
-          if (item.app) apps.push(item.app);
-        }
-      }
-    }
-
-    for (const app of apps) {
-      const titleNorm = stripPunct(app.title || '');
-      if (!titleNorm.includes(nameNorm) && !nameNorm.includes(titleNorm)) continue;
-
+    const app = pickTapTapApp(responses, gameName);
+    if (app) {
       const link = `https://www.taptap.cn/app/${app.id}`;
       const officialName = app.title || null;
 
@@ -350,10 +395,7 @@ async function searchAppFromTapTap(gameName) {
         await detailPage.goto(link, { waitUntil: 'domcontentloaded', timeout: 15000 });
         const detailHtml = await detailPage.content();
         await detailPage.close();
-        const tagRe = /,"([^"]+)","taptap:\/\/taptap\.com\/library\?tag=/g;
-        const fullTags = [];
-        let tm;
-        while ((tm = tagRe.exec(detailHtml)) !== null) fullTags.push(tm[1]);
+        const fullTags = extractTapTapTags(detailHtml);
         if (fullTags.length > 0) rawType = fullTags.join('、');
       } catch {}
 
@@ -551,4 +593,4 @@ function initCacheFromExistingData() {
   return { total: Object.keys(cache).length, added };
 }
 
-module.exports = { loadCache, saveCache, enrichGames, updateCacheEntry, initCacheFromExistingData, searchGameFromYYB, searchAppGameLink, acquireBrowser, releaseBrowser, closeBrowser };
+module.exports = { loadCache, saveCache, enrichGames, pickTapTapApp, extractTapTapTags, updateCacheEntry, initCacheFromExistingData, searchGameFromYYB, searchAppGameLink, acquireBrowser, releaseBrowser, closeBrowser };
