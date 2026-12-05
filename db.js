@@ -2,6 +2,7 @@ const initSqlJs = require('sql.js');
 const fs = require('fs');
 const path = require('path');
 const config = require('./config');
+const { atomicWriteSync } = require('./atomic-write');
 
 fs.mkdirSync(path.dirname(config.DB_PATH), { recursive: true });
 
@@ -110,9 +111,7 @@ function saveDb() {
   saving = true;
   try {
     const data = db.export();
-    const tmpPath = config.DB_PATH + '.tmp';
-    fs.writeFileSync(tmpPath, Buffer.from(data));
-    fs.renameSync(tmpPath, config.DB_PATH);
+    atomicWriteSync(config.DB_PATH, Buffer.from(data));
     try { lastSaveMtime = fs.statSync(config.DB_PATH).mtimeMs; } catch {}
   } finally {
     saving = false;

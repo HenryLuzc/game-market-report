@@ -1,6 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 const config = require('./config');
+const { atomicWriteSync } = require('./atomic-write');
 const db = require('./db');
 const Anthropic = require('@anthropic-ai/sdk').default;
 const puppeteer = require('puppeteer-core');
@@ -48,9 +49,7 @@ function loadCache() {
 }
 
 function saveCache(cache) {
-  const tmpPath = config.GAME_CACHE_PATH + '.tmp';
-  fs.writeFileSync(tmpPath, JSON.stringify(cache, null, 2), 'utf-8');
-  fs.renameSync(tmpPath, config.GAME_CACHE_PATH);
+  atomicWriteSync(config.GAME_CACHE_PATH, JSON.stringify(cache, null, 2), 'utf-8');
 }
 
 const stripPunct = s => s.replace(/[：:\-—–·・･、,.\s]+/g, '');
@@ -542,7 +541,9 @@ async function enrichGames(games, cache, category = 'minigame', opts = {}) {
       cache[cacheKey(searchKey, category)] = entry;
     }
   }
-  saveCache(cache);
+  // Persistence is left to the caller (report-pipeline merges every lane's
+  // updates and saves once). Writing here made a transient Windows rename lock
+  // fail the whole report lane even though the report itself was fine.
   const source = category === 'app' ? 'APP' : 'YYB';
   console.log(`[GameCache] ${source} 搜索完成: ${Object.keys(found).length}/${toSearch.length} 命中`);
 

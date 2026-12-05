@@ -1,5 +1,6 @@
 const fs = require('fs');
 const config = require('./config');
+const { atomicWriteSync } = require('./atomic-write');
 
 let nextId = 1;
 let writeQueue = Promise.resolve();
@@ -24,9 +25,7 @@ function loadTargets() {
 
 function saveTargets(targets) {
   fs.mkdirSync(require('path').dirname(config.SEND_TARGETS_PATH), { recursive: true });
-  const tmp = config.SEND_TARGETS_PATH + '.tmp';
-  fs.writeFileSync(tmp, JSON.stringify(targets, null, 2), 'utf-8');
-  fs.renameSync(tmp, config.SEND_TARGETS_PATH);
+  atomicWriteSync(config.SEND_TARGETS_PATH, JSON.stringify(targets, null, 2), 'utf-8');
 }
 
 function addTarget({ type, target, name }) {

@@ -267,12 +267,11 @@ async function runPipeline({ types = ['tencent', 'bytedance', 'tencent_app', 'by
   const orderedTypes = [...types].sort((a, b) => SEND_ORDER.indexOf(a) - SEND_ORDER.indexOf(b));
 
   console.log(`[Pipeline] 并行生成 ${types.length} 份报告...`);
+  // Each lane gets its own shallow copy. Kept outside the promise so search
+  // results can be merged even when the lane later fails (LLM / card script).
+  const cacheCopies = types.map(() => ({ ...baseCache }));
   const genResults = await Promise.allSettled(
-    types.map(type => {
-      const cacheCopy = { ...baseCache };
-      return generateReport(type, rows, dateRange, cacheCopy)
-        .then(result => ({ result, cacheCopy }));
-    })
+    types.map((type, i) => generateReport(type, rows, dateRange, cacheCopies[i]))
   );
 
   // All generation lanes have settled — tear down the shared headless browser.
@@ -283,12 +282,23 @@ async function runPipeline({ types = ['tencent', 'bytedance', 'tencent_app', 'by
   const generated = new Map();
   const allResults = [];
   const mergedCache = { ...baseCache };
+  let cacheDirty = false;
+  for (let i = 0; i < types.length; i++) {
+    // Merge only entries this lane actually wrote. enrichGames assigns new
+    // objects, so unchanged entries keep the base reference. Copying the whole
+    // snapshot would let a lane revert another lane's update to the same key.
+    for (const [key, entry] of Object.entries(cacheCopies[i])) {
+      if (entry !== baseCache[key]) {
+        mergedCache[key] = entry;
+        cacheDirty = true;
+      }
+    }
+  }
   for (let i = 0; i < types.length; i++) {
     const type = types[i];
     const result = genResults[i];
     if (result.status === 'fulfilled') {
-      generated.set(type, result.value.result);
-      Object.assign(mergedCache, result.value.cacheCopy);
+      generated.set(type, result.value);
     } else {
       console.error(`[Pipeline] ${type} 生成失败:`, result.reason?.message);
       const preRecords = recordMap && recordMap[type];
@@ -311,8 +321,14 @@ async function runPipeline({ types = ['tencent', 'bytedance', 'tencent_app', 'by
     }
   }
 
-  if (Object.keys(mergedCache).length > Object.keys(baseCache).length) {
-    gameCache.saveCache(mergedCache);
+  // Best-effort: a failed cache write only costs a re-search next run, so it
+  // must never stop reports that were already generated from being sent.
+  if (cacheDirty) {
+    try {
+      gameCache.saveCache(mergedCache);
+    } catch (err) {
+      console.error('[Pipeline] 游戏缓存落盘失败(不影响发送，下次运行会重新搜索):', err.message);
+    }
   }
 
   // Phase 2: send in fixed order
