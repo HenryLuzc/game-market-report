@@ -2532,5 +2532,23 @@
     "category": "app",
     "raw_type": "奇幻、角色扮演",
     "officialName": "龙约"
+  },
+  "三国志幻想大陆_minigame": {
+    "link": "https://sj.qq.com/appdetail/wx3ea6af223ca61638",
+    "type": "-",
+    "category": "minigame",
+    "officialName": "三国志幻想大陆"
+  },
+  "镇魂街：破晓_minigame": {
+    "link": "https://sj.qq.com/appdetail/wxccc0521829fdcecb",
+    "type": "角色扮演、卡牌",
+    "category": "minigame",
+    "officialName": "镇魂街：破晓"
+  },
+  "几何大作战_minigame": {
+    "link": "https://sj.qq.com/appdetail/wxa205e09e51b7543c",
+    "type": "休闲益智、烧脑",
+    "category": "minigame",
+    "officialName": "几何大作战"
   }
 }
