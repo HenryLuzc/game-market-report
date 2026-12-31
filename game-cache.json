@@ -2550,5 +2550,180 @@
     "type": "休闲益智、烧脑",
     "category": "minigame",
     "officialName": "几何大作战"
+  },
+  "绘三国_minigame": {
+    "link": "https://sj.qq.com/appdetail/wx3e1f2892aa514973",
+    "type": "休闲益智、烧脑",
+    "category": "minigame",
+    "officialName": "绘三国"
+  },
+  "无畏冒险_minigame": {
+    "link": "https://sj.qq.com/appdetail/wxa655537dfdc196a9",
+    "type": "休闲益智、烧脑",
+    "category": "minigame",
+    "officialName": "无畏冒险"
+  },
+  "侠义江湖_minigame": {
+    "link": "https://sj.qq.com/appdetail/wx6cb5ea36666a09c3",
+    "type": "角色扮演、ARPG",
+    "category": "minigame",
+    "officialName": "侠义江湖"
+  },
+  "元素穿梭_minigame": {
+    "link": "https://sj.qq.com/appdetail/wx3beab0eeffcd4b43",
+    "type": "角色扮演、ARPG",
+    "category": "minigame",
+    "officialName": "元素穿梭"
+  },
+  "乱世英雄传_minigame": {
+    "link": "https://sj.qq.com/appdetail/wx7d4720818ef80992",
+    "type": "-",
+    "category": "minigame",
+    "officialName": "乱世英雄传"
+  },
+  "的确很烧脑_minigame": {
+    "link": "https://sj.qq.com/appdetail/wxf766dc8337af42f4",
+    "type": "休闲益智、消除",
+    "category": "minigame",
+    "officialName": "的确很烧脑"
+  },
+  "灵石防线_minigame": {
+    "link": "https://sj.qq.com/appdetail/wx740c4b784721e318",
+    "type": "-",
+    "category": "minigame",
+    "officialName": "灵石防线"
+  },
+  "猛将战纪_minigame": {
+    "link": "https://sj.qq.com/appdetail/wx25a7e31fe05e320c",
+    "type": "-",
+    "category": "minigame",
+    "officialName": "猛将战纪"
+  },
+  "星布谷地_app": {
+    "link": "https://www.taptap.cn/app/776320",
+    "type": "模拟经营、休闲",
+    "category": "app",
+    "raw_type": "模拟经营、3D、休闲、社交、种田、多人联机、角色扮演、建造、治愈、模拟",
+    "officialName": "星布谷地"
+  },
+  "变形金刚：新纪元_app": {
+    "link": "https://www.taptap.cn/app/901325",
+    "type": "策略、养成",
+    "category": "app",
+    "raw_type": "放置、策略、剧情、收集",
+    "officialName": "变形金刚：新纪元"
+  },
+  "我要去修行_minigame": {
+    "link": "https://sj.qq.com/appdetail/wx0ad978920a831b66",
+    "type": "-",
+    "category": "minigame",
+    "officialName": "我要去修行"
+  },
+  "动物搬搬砖_minigame": {
+    "link": "https://sj.qq.com/appdetail/wx12c960fd5d45dd89",
+    "type": "休闲益智、消除",
+    "category": "minigame",
+    "officialName": "动物搬搬砖"
+  },
+  "最强解环王_minigame": {
+    "link": "https://sj.qq.com/appdetail/wx0f5b77674d65d73a",
+    "type": "休闲益智、消除",
+    "category": "minigame",
+    "officialName": "最强解环王"
+  },
+  "镇魂街王者归来_app": {
+    "link": "https://www.taptap.cn/app/792753",
+    "type": "动作冒险、二次元",
+    "category": "app",
+    "raw_type": "角色扮演、动作、二次元、国漫、ARPG、3D",
+    "officialName": "镇魂街王者归来"
+  },
+  "奇迹：新纪元_app": {
+    "link": "https://www.taptap.cn/app/902043",
+    "type": "MMORPG、角色扮演",
+    "category": "app",
+    "raw_type": "角色扮演、多人联机、魔幻",
+    "officialName": "奇迹：新纪元"
+  },
+  "伍六七：暗影交锋_app": {
+    "link": "https://www.taptap.cn/app/730107",
+    "type": "动作冒险、角色扮演",
+    "category": "app",
+    "raw_type": "角色扮演、国漫、像素、动作、冒险、模拟经营、横版、2D、多人联机、APRG、热血",
+    "officialName": "伍六七：暗影交锋"
+  },
+  "合合百货城_minigame": {
+    "link": "https://sj.qq.com/appdetail/wxd127c3b318d87033",
+    "type": "-",
+    "category": "minigame",
+    "officialName": "合合百货城"
+  },
+  "菲菲奇旅记_minigame": {
+    "link": "https://sj.qq.com/appdetail/wx8620ba3a951ef053",
+    "type": "休闲益智、消除",
+    "category": "minigame",
+    "officialName": "菲菲奇旅记"
+  },
+  "解压打麻将_minigame": {
+    "link": "https://sj.qq.com/appdetail/wx44bf728070de6136",
+    "type": "-",
+    "category": "minigame",
+    "officialName": "解压打麻将"
+  },
+  "家园最后防线_minigame": {
+    "link": "https://sj.qq.com/appdetail/wx401f5c95ece17389",
+    "type": "休闲益智、消除",
+    "category": "minigame",
+    "officialName": "家园最后防线"
+  },
+  "闯了一关_minigame": {
+    "link": "https://sj.qq.com/appdetail/wxa5decc3602fb0192",
+    "type": "-",
+    "category": "minigame",
+    "officialName": "闯了一关"
+  },
+  "异人之下_app": {
+    "link": "https://www.taptap.cn/app/730674",
+    "type": "动作冒险",
+    "category": "app",
+    "raw_type": "高画质、格斗、动作",
+    "officialName": "异人之下"
+  },
+  "三国志：王道天下_app": {
+    "link": "https://www.taptap.cn/app/824115",
+    "type": "SLG、策略",
+    "category": "app",
+    "raw_type": "SLG、三国、3D、策略",
+    "officialName": "三国志：王道天下"
+  },
+  "解压超解压_minigame": {
+    "link": "https://sj.qq.com/appdetail/wx5144a36f341427a0",
+    "type": "角色扮演、卡牌",
+    "category": "minigame",
+    "officialName": "解压超解压"
+  },
+  "暮光海岛_minigame": {
+    "link": "https://sj.qq.com/appdetail/wx40672c6f884bb771",
+    "type": "休闲益智、经营",
+    "category": "minigame",
+    "officialName": "暮光海岛"
+  },
+  "解局达人_minigame": {
+    "link": "https://sj.qq.com/appdetail/wx9080125b3b6dafb4",
+    "type": "休闲益智、烧脑",
+    "category": "minigame",
+    "officialName": "解局达人"
+  },
+  "花开时见你_minigame": {
+    "link": "https://sj.qq.com/appdetail/wx4836c89da60df11a",
+    "type": "-",
+    "category": "minigame",
+    "officialName": "花开时见你"
+  },
+  "斗阵序列_minigame": {
+    "link": "https://sj.qq.com/appdetail/wx0a2ffeeb333df445",
+    "type": "-",
+    "category": "minigame",
+    "officialName": "斗阵序列"
   }
 }
