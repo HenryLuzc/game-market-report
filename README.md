@@ -215,7 +215,7 @@ npm run init-cache
 ## 技术栈
 
 - Node.js + Express
-- Claude API (`claude-sonnet-4-6` / `claude-opus-4-6`) — 表格数据解析 + 游戏类型标签归一化 + 趋势洞察 + 智能分析
+- Claude API (`claude-opus-5-5`) — 表格数据解析 + 游戏类型标签归一化 + 趋势洞察 + 智能分析
 - 飞书 Open API — 读表格、发卡片
 - sql.js (WASM SQLite) — 发送记录 + 游戏标签 + 分析洞察持久化
 - node-cron — 定时调度
